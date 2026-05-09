@@ -1,3 +1,34 @@
+# DevPulse — GitHub Profile Analytics
+
+A GitHub profile analytics dashboard built with Next.js 14, TypeScript, Tailwind CSS, Framer Motion, and Recharts.
+
+## Features
+- Profile card with avatar, bio, location, and join date
+- Animated stats: total stars, forks, public repos, followers
+- Top 6 repositories with language, stars, forks, and topics
+- Language breakdown donut chart
+- 52-week contribution heatmap
+- Recent activity feed
+- Shareable URLs — every profile is bookmarkable via ?u=username
+- Skeleton loading states and friendly error messages
+
+## Tech stack
+Next.js 14 · TypeScript · Tailwind CSS · Framer Motion · Recharts · React Query · GitHub REST API
+
+## Getting started
+git clone https://github.com/dakseid/devpulse
+cd devpulse
+pnpm install
+cp .env.local.example .env.local
+pnpm dev
+
+## GitHub token
+Without a token: 60 API requests/hour.
+With a token: 5,000/hour.
+Generate at github.com/settings/tokens — no scopes needed.
+
+## Built by
+Esaias Akinyemi · github.com/dakseid · esaias.dev
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
